@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 0.95,
-          "width": 0.9
+          "height": 1.15,
+          "width": 0.3
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -64,9 +64,9 @@
           "min_island_area": 10.0,
           "min_thickness": 0.025,
           "pad_connection": 2,
-          "remove_islands": 0,
-          "thermal_relief_gap": 0.15,
-          "thermal_relief_spoke_width": 0.15
+          "remove_islands": 1,
+          "thermal_relief_gap": 0.025,
+          "thermal_relief_spoke_width": 0.025
         }
       },
       "diff_pair_dimensions": [
@@ -528,10 +528,13 @@
         "wire_width": 6
       },
       {
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2,
         "name": "Coplanar_waveguide",
         "pcb_color": "rgb(188, 133, 33)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.19,
         "tuning_profile": ""
       },
       {
@@ -550,7 +553,7 @@
         "via_drill": 0.5
       },
       {
-        "clearance": 0.94,
+        "clearance": 0.75,
         "diff_pair_gap": 0.25,
         "diff_pair_width": 0.3112,
         "name": "USB_DIFF",
@@ -588,11 +591,15 @@
       },
       {
         "netclass": "USB_DIFF",
-        "pattern": "/usb_and_prog/USB_D_M"
+        "pattern": "/usb_and_prog/USB_D_N"
       },
       {
         "netclass": "USB_DIFF",
         "pattern": "/usb_and_prog/USB_D_P"
+      },
+      {
+        "netclass": "Coplanar_waveguide",
+        "pattern": "Net-(J2-In)"
       }
     ]
   },
