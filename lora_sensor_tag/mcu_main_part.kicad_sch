@@ -4297,16 +4297,6 @@
 		)
 		(uuid "05c4463c-433a-48ae-9e83-de60a2d693ad")
 	)
-	(text "?"
-		(exclude_from_sim no)
-		(at 109.22 74.168 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "159b9bf1-0442-41af-b608-2c0556f7cfa6")
-	)
 	(text "External capacitors calculation:\nCL = (C1 * C2) / (C1 + C2) + Cstray\n\nCL - load capacitance (from datasheet - 9pF)\nCstray - parasitic capacitance (from 3pF to 5pF)\n\nCL - Cstray = 9pF - 4pF = 5pF\n\nLet's assume that C21 and C22 are equal:\nC21 = C22 = 2 * (CL - Cstray) = 2 * 5 = 10pF\n\nReal range:\nfrom 10pF to 12pF\n\nPierce oscillator \n(physics of the oscillator and capacitor connections)\n\nResource\nhttps://support.microchip.com/s/article/Calculating-crystal-load-capacitor"
 		(exclude_from_sim no)
 		(at 116.078 112.776 0)
@@ -4925,16 +4915,6 @@
 			(type default)
 		)
 		(uuid "1e599804-5a4e-49f6-b158-e08cb42ad359")
-	)
-	(wire
-		(pts
-			(xy 45.72 177.8) (xy 45.72 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fd357e6-c192-417d-a08f-9ce8d8ce6721")
 	)
 	(wire
 		(pts
@@ -5888,7 +5868,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 85.09) (xy 71.12 85.09)
+			(xy 67.31 85.09) (xy 90.17 85.09)
 		)
 		(stroke
 			(width 0)
@@ -6097,7 +6077,7 @@
 		(uuid "ff02c5a3-67c7-4086-896c-c8e9654f2e62")
 	)
 	(image
-		(at -34.29 46.99)
+		(at 330.2 111.76)
 		(uuid "409169ec-bce0-4c59-9fbd-6439e4f38884")
 		(data "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEB"
 			"AQEBAQEBAQEBAQECAgICAgICAgICAgMDAwMDAwMDAwP/2wBDAQEBAQEBAQIBAQICAgECAgMDAwMD"
@@ -10508,7 +10488,7 @@
 		(uuid "4fd5326e-861f-41ba-8478-722d4fc1c4ef")
 	)
 	(label "MCU_LORA_NRESET"
-		(at 52.07 176.53 270)
+		(at 45.72 176.53 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10536,16 +10516,6 @@
 			(justify left bottom)
 		)
 		(uuid "5b084a28-9a88-4d0f-9023-1d38a5152b1f")
-	)
-	(label "MCU_LORA_NRESET"
-		(at 45.72 177.8 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5e1c0112-4dd5-4e31-b31e-8dea6d6574f4")
 	)
 	(label "SCL"
 		(at 97.79 74.93 0)
@@ -10728,7 +10698,7 @@
 		(uuid "c1921dd0-44b1-4b12-a7ab-76965012f568")
 	)
 	(label "LoRa_DIO0"
-		(at 57.15 176.53 270)
+		(at 50.8 176.53 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10852,7 +10822,7 @@
 	)
 	(hierarchical_label "GPIO_PG_ALERT"
 		(shape output)
-		(at 71.12 85.09 0)
+		(at 90.17 85.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14909,7 +14879,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 57.15 176.53 0)
+		(at 50.8 176.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14918,8 +14888,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "57848cfa-da7a-46b7-b4e2-eac3abf0b503")
-		(property "Reference" "TP8"
-			(at 55.626 171.45 0)
+		(property "Reference" "TP7"
+			(at 49.276 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14930,7 +14900,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 59.69 174.4979 0)
+			(at 53.34 174.4979 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14942,7 +14912,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 62.23 176.53 0)
+			(at 55.88 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14953,7 +14923,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 176.53 0)
+			(at 55.88 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14964,7 +14934,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 57.15 176.53 0)
+			(at 50.8 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14980,7 +14950,7 @@
 		(instances
 			(project "lora_sensor_tag"
 				(path "/c36711c6-27c1-4315-8bea-60438d6eedb7/0225fd9c-2ccf-458f-94a3-e2ffa44f3192"
-					(reference "TP8")
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -17971,85 +17941,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 45.72 176.53 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e3016917-04f8-493d-bf79-259a87564b6e")
-		(property "Reference" "TP6"
-			(at 44.196 171.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 48.26 174.4979 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 50.8 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 45.72 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "787d1d03-43fb-4785-a2bc-6f715cb779a1")
-		)
-		(instances
-			(project "lora_sensor_tag"
-				(path "/c36711c6-27c1-4315-8bea-60438d6eedb7/0225fd9c-2ccf-458f-94a3-e2ffa44f3192"
-					(reference "TP6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 67.31 157.48 0)
 		(unit 1)
@@ -19500,7 +19391,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 52.07 176.53 0)
+		(at 45.72 176.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19509,8 +19400,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fab7fafe-ce41-4de0-9bba-bbbc29841000")
-		(property "Reference" "TP7"
-			(at 50.546 171.45 0)
+		(property "Reference" "TP6"
+			(at 44.196 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19521,7 +19412,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 54.61 174.4979 0)
+			(at 48.26 174.4979 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19533,7 +19424,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 57.15 176.53 0)
+			(at 50.8 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19544,7 +19435,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 176.53 0)
+			(at 50.8 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19555,7 +19446,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 52.07 176.53 0)
+			(at 45.72 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19571,7 +19462,7 @@
 		(instances
 			(project "lora_sensor_tag"
 				(path "/c36711c6-27c1-4315-8bea-60438d6eedb7/0225fd9c-2ccf-458f-94a3-e2ffa44f3192"
-					(reference "TP7")
+					(reference "TP6")
 					(unit 1)
 				)
 			)

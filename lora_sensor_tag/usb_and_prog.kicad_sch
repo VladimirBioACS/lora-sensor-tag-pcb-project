@@ -3830,10 +3830,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "02980d63-4d07-40ef-b966-4d6d7cc870f8")
 		(property "Reference" "H1"
-			(at 26.67 96.5199 0)
+			(at 22.606 94.742 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3845,6 +3844,7 @@
 		)
 		(property "Value" "MountingHole"
 			(at 26.67 99.0599 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4062,10 +4062,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "13566a17-b617-43e0-9d72-1745bddad603")
 		(property "Reference" "H4"
-			(at 82.55 96.5199 0)
+			(at 78.74 94.996 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4077,6 +4076,7 @@
 		)
 		(property "Value" "MountingHole"
 			(at 82.55 99.0599 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4138,10 +4138,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "16efc9e1-bb3c-4c09-ad5e-52205bc702a9")
 		(property "Reference" "H3"
-			(at 63.5 96.5199 0)
+			(at 59.436 94.996 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4153,6 +4152,7 @@
 		)
 		(property "Value" "MountingHole"
 			(at 63.5 99.0599 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4891,10 +4891,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3c3ef375-c82a-4495-ac93-8484f82d58ca")
 		(property "Reference" "H2"
-			(at 45.72 96.5199 0)
+			(at 41.656 94.742 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4906,6 +4905,7 @@
 		)
 		(property "Value" "MountingHole"
 			(at 45.72 99.0599 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
